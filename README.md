@@ -22,5 +22,6 @@ or create a pull request.
 | [Unsplash](https://unsplash.com/)                                                               | Free stock images.                                                                 | Photos                     |
 | [PhoneGenerator](https://phonegenerator.net/)                                                   | Fake phone numbers generator.                                                      | Phone numbers              |
 | [Random User Generator](https://randomuser.me/)                                                 | Open source API for generating random user data.                                   | People + accompanying data |
+| [StateAddress](https://stateaddress.com)                                                        | Census-matched US address samples for 19 states (CSV/JSON, free, no signup).       | US addresses, ZIP codes    |
 
 ![This project is licensed under CC-BY-SA-4.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)
